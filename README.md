@@ -119,7 +119,7 @@ flowchart LR
 ## 🧰 Tech Arsenal
 
 **Backend**<br/>
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,gradle&perline=5" />
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate&perline=3" />
 
 **Frontend (side projects)**<br/>
 <img src="https://skillicons.dev/icons?i=react,vite,tailwind,js,html,css&perline=6" />
@@ -128,15 +128,17 @@ flowchart LR
 <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,jenkins,git&perline=6" />
 
 **Data**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,oracle,redis&perline=4" />
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,redis&perline=3" />
 
 **Testing & Tools**<br/>
-<img src="https://skillicons.dev/icons?i=idea,eclipse,postman,jira,github&perline=5" />
+<img src="https://skillicons.dev/icons?i=idea,eclipse,postman,github&perline=4" />
 
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle%20DB-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 </div>
 
