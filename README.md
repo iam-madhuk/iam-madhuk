@@ -1,69 +1,104 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Madhu%20Kumari&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=I%20make%2015%20million%20operations%20a%20day%20look%20boring.&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=260&section=header&text=Madhu%20Kumari&fontSize=64&fontColor=00d4ff&animation=twinkling&fontAlignY=40&desc=AI%20writes%20the%20code.%20Backend%20engineers%20make%20it%20survive%20production.&descAlignY=64&descSize=17&descColor=ffffff" width="100%"/>
 
 <a href="https://github.com/iam-madhuk">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=700&lines=Senior+Java+Backend+Engineer+%E2%98%95;Spring+Boot+%7C+Microservices+%7C+AWS;Concurrency+nerd+%F0%9F%94%92+Redis+locks+are+my+love+language;YouTuber+at+BiharGeeks+%F0%9F%8E%A5;9%2B+years+of+turning+coffee+into+scalable+APIs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=800&color=00D4FF&center=true&vCenter=true&width=760&lines=Senior+Java+Backend+Engineer+%E2%98%95;Building+backends+AI+products+stand+on+%F0%9F%A7%A0;15M%2B+operations%2Fday+%7C+Spring+Boot+%7C+Redis+%7C+AWS;Human+%2B+AI+pair+programming+%F0%9F%A4%9D;Teaching+backend+on+YouTube+%E2%80%94+BiharGeeks+%F0%9F%8E%A5" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/i-am-madhuk/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/i-am-madhuk/)
 [![YouTube](https://img.shields.io/badge/YouTube-BiharGeeks-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@BiharGeeks)
 [![Topmate](https://img.shields.io/badge/Topmate-Book%20a%201:1-FF6C37?style=for-the-badge)](https://topmate.io/madhuk)
 [![Email](https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madhuk0092@gmail.com)
 
-![Profile Views](https://komarev.com/ghpvc/?username=iam-madhuk&label=Visitors&color=00d4ff&style=for-the-badge)
+![Visitors](https://komarev.com/ghpvc/?username=iam-madhuk&label=Visitors&color=00d4ff&style=for-the-badge)
 
 </div>
 
 ---
 
-## 👩‍💻 `whoami`
+## 🧬 The AI-Era Thesis
+
+> Every AI product, from chatbots to copilots to agents, is still a **backend problem** at its core:
+> requests, queues, caches, databases, locks, auth, cost and uptime.
+> Models get the headlines. **Reliable systems get the users.**
+
+I'm a **Senior Java Backend Engineer with 9+ years** of experience, and I build the layer that has to stay up when everything else gets smarter.
+
+<div align="center">
+
+| 🧠 AI generates | 🛡️ Backend engineering guarantees |
+|:---:|:---:|
+| Code, drafts, suggestions | Correctness under concurrency |
+| Ideas at speed | Security: JWT, OAuth, encryption |
+| First versions | Performance at **15M+ ops/day** |
+| Prototypes | Observability, testing, deployability |
+
+</div>
+
+---
+
+## 🤖 My Human + AI Workflow
+
+I use **GitHub Copilot, ChatGPT, Claude and Cursor** every day, and I treat them like a very fast junior pair programmer: great at drafts, never trusted blindly.
+
+```
+   💡 Problem ──▶ 🧠 I design (boundaries, data model, failure modes)
+                         │
+                         ▼
+               🤖 AI drafts code / tests / boilerplate
+                         │
+                         ▼
+        🔍 I review: concurrency? edge cases? security? cost?
+                         │
+                         ▼
+     ✅ JUnit + Mockito + integration tests ──▶ 🔧 SonarQube ──▶ 🚀 Ship
+```
+
+**My rules for AI-assisted dev**
+
+1. 🧠 **Design first, prompt second.** AI is only as good as the architecture I hand it.
+2. 🔍 **Review everything.** I read every generated line like it's a PR from a stranger.
+3. 🧪 **Tests are the contract.** If AI wrote it, a test must prove it.
+4. 🔐 **Never paste secrets or sensitive data into a prompt.**
+5. ⚡ **Measure, don't guess.** Profile before "optimizing."
+
+---
+
+## ⚡ Where I Operate: Scale and Concurrency
 
 ```java
 public class Madhu implements BackendEngineer {
 
-    String name        = "Madhu Kumari";
-    String role        = "Associate Staff Engineer @ Nagarro";
-    String experience  = "9+ years";
-    String basedIn     = "New Delhi, India 🇮🇳";
+    String role       = "Associate Staff Engineer @ Nagarro";
+    String experience = "9+ years";
+    String based      = "New Delhi, India 🇮🇳";
 
-    String[] superpowers = {
-        "Spring Boot microservices",
-        "High-volume data processing (15M+ ops/day)",
-        "Redis distributed locking",
-        "Query & API performance tuning",
-        "AWS + Azure cloud apps"
+    // Real-world scale
+    long opsPerDay    = 15_000_000L;
+
+    String[] tools    = {
+        "Parallel Streams", "Batch Processing", "Async Message Queues",
+        "Redis Distributed Locks", "Spring Boot", "MySQL + MongoDB", "AWS"
     };
 
-    String sideQuest   = "Teaching Java & backend on YouTube (BiharGeeks)";
-    String fuel        = "Chai, code reviews and a good concurrency bug";
-
-    public void work() {
-        while (alive) {
-            design();
-            build();
-            test();       // JUnit + Mockito, always
-            optimize();   // indexes, batching, pooling
-            ship();
-            repeat();
-        }
+    public void typicalDay() {
+        design();       // service & DB boundaries
+        build();        // with AI as my copilot
+        test();         // JUnit + Mockito, no exceptions
+        optimize();     // indexing, pagination, batching, pooling
+        ship();         // Jenkins ─▶ Docker ─▶ cloud
     }
 }
 ```
 
----
-
-## ⚡ The 15 Million Club
-
-> **15M+ operations per day.** That's the scale of the data processing system I help design and build.
-
 <div align="center">
 
-| 🧵 Parallel Streams | 📦 Batch Processing | 📨 Async Message Queues | 🔐 Redis Distributed Locks |
+| 🧵 Parallel Streams | 📦 Batch Workflows | 📨 Async Queues | 🔐 Redis Locks |
 |:---:|:---:|:---:|:---:|
-| Faster workload execution | Large datasets across MySQL and MongoDB | Decoupled, scalable processing | No conflicting work across instances |
+| Faster execution | Large datasets across MySQL & MongoDB | Decoupled processing | No conflicting work across instances |
 
 </div>
 
@@ -81,7 +116,7 @@ Client ─▶  REST API   ├────▶│ Service Layer ├────▶
 
 ---
 
-## 🧰 My Arsenal
+## 🧰 Arsenal
 
 <div align="center">
 
@@ -102,6 +137,11 @@ Client ─▶  REST API   ├────▶│ Service Layer ├────▶
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=flat-square&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
+
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
 ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat-square)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
@@ -112,11 +152,9 @@ Client ─▶  REST API   ├────▶│ Service Layer ├────▶
 
 </div>
 
-**AI-assisted dev?** Yes. I pair with GitHub Copilot, ChatGPT, Claude and Cursor, and I still review every line. 🤝
-
 ---
 
-## 🗺️ Quest Log (Career Timeline)
+## 🗺️ Quest Log
 
 ```
 2017 ─┬─ 🟢 Aithent Technologies ── Software Engineer
@@ -135,26 +173,38 @@ Client ─▶  REST API   ├────▶│ Service Layer ├────▶
 
 ## 🏅 Achievements Unlocked
 
-- 🏆 Contributed to a system processing **15M+ operations per day**
-- ☁️ Built **real-time alerting** with AWS Lambda and SNS
-- 🔐 Integrated **AWS KMS** encryption into cloud applications
-- ⚡ Tuned SQL and REST APIs with indexing, pagination, batching and connection pooling
-- 📦 Built scalable **file upload and AWS S3** storage services
+- 🏆 Contributed to a data processing system handling **15M+ operations per day**
+- 🔐 Implemented **Redis-based distributed locking** to prevent conflicting processing across instances
+- ⚡ Tuned SQL queries and REST APIs: indexing, pagination, batching, connection pooling
+- ☁️ Built **real-time alerting** with AWS Lambda + SNS; integrated **AWS KMS** encryption
+- 📦 Shipped scalable **file upload + AWS S3** storage services
 - 🧑‍✈️ Led an Agile team as **Technical Lead**
-- 🎓 **MCA** (GGSIPU) and **BCA** (IGNOU)
+- 🎓 **MCA** (GGSIPU) · **BCA** (IGNOU)
 - 📜 HackerRank *Problem Solving (Basic)* · LinkedIn *Problem Solving Techniques* · Udemy *Ultimate AWS Certified Cloud Practitioner*
 
 ---
 
-## 🎥 Beyond the Code: BiharGeeks
+## 🔭 Leveling Up (AI-Era Roadmap)
 
-I run **[BiharGeeks](https://www.youtube.com/@BiharGeeks)**, a place where complex backend topics get explained in plain language:
+- [x] Daily AI-assisted development (Copilot, ChatGPT, Claude, Cursor)
+- [x] Distributed systems in production (queues, locks, batching)
+- [ ] Integrating LLM APIs into Spring Boot services
+- [ ] Designing resilient backends for AI workloads (rate limits, retries, caching, cost control)
+- [ ] Deeper system design and distributed architecture
+- [ ] More BiharGeeks videos on Java + AI-assisted development
+
+---
+
+## 🎥 BiharGeeks: Learning in Public
+
+I run **[BiharGeeks](https://www.youtube.com/@BiharGeeks)** on YouTube to explain backend topics in simple language:
 
 - ☕ Java & Spring Boot, made approachable
-- 🧠 Backend and system design concepts
+- 🧠 System design and backend concepts
+- 🤖 Using AI tools without losing engineering fundamentals
 - 🎯 Interview prep and career tips
 
-Stuck on a career decision or want a mock interview? **[Grab a slot on Topmate →](https://topmate.io/madhuk)**
+Want a mock interview or career guidance? **[Book a session on Topmate →](https://topmate.io/madhuk)**
 
 ---
 
@@ -173,29 +223,19 @@ Stuck on a career decision or want a mock interview? **[Grab a slot on Topmate �
 
 ---
 
-## 🌱 Currently
-
-| | |
-|---|---|
-| 🔭 **Exploring** | System design and distributed systems |
-| 🔨 **Building** | Scalable Spring Boot services at Nagarro |
-| 🎬 **Creating** | New Java and backend videos for BiharGeeks |
-| 💬 **Ask me about** | Java, Spring Boot, concurrency, AWS, interviews |
-
----
-
 ## 🎲 Fun Facts
 
-- 🧵 I find a well-placed Redis lock more satisfying than it should be
-- 🐛 My favorite bugs are the ones that only show up under load
+- 🧵 A well-placed Redis lock gives me more joy than it should
+- 🐛 My favorite bugs only show up under load
 - ☕ I run on chai and Java (both strong)
-- 📚 I believe if you can't explain it simply, you haven't learned it yet, which is why I make videos
+- 🤖 AI can write a thread pool in seconds, and I'm the one who knows when it'll deadlock
+- 📚 If I can't explain it simply, I haven't learned it yet, which is why I make videos
 
 ---
 
 <div align="center">
 
-### 🤝 Let's build something great together
+### 🤝 Building something that needs to scale? Let's talk.
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/i-am-madhuk/)
 [![YouTube](https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@BiharGeeks)
@@ -204,6 +244,6 @@ Stuck on a career decision or want a mock interview? **[Grab a slot on Topmate �
 
 *⭐ Found something useful? Drop a star, it keeps the chai flowing. ⭐*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" width="100%"/>
 
 </div>
