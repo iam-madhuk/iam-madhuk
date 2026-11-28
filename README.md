@@ -241,8 +241,6 @@ A Java Spring Boot project built around Azure OCR.
 
 ![Streak](https://streak-stats.demolab.com/?user=iam-madhuk&theme=radical&hide_border=true)
 
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=iam-madhuk&theme=react-dark&hide_border=true&area=true&color=00d4ff&line=7b2ff7&point=ff2e97)
-
 ### 🐍 Contribution Snake
 
 <img src="https://raw.githubusercontent.com/iam-madhuk/iam-madhuk/output/github-contribution-grid-snake-dark.svg" alt="snake" />
