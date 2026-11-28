@@ -121,6 +121,9 @@ flowchart LR
 **Backend**<br/>
 <img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,gradle&perline=5" />
 
+**Frontend (side projects)**<br/>
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,js,html,css&perline=6" />
+
 **Cloud & DevOps**<br/>
 <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,jenkins,git&perline=6" />
 
@@ -174,6 +177,35 @@ timeline
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
+
+## 📂 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚖️ [NyayBuddy](https://github.com/iam-madhuk/nyaybuddy)
+*Law made simple.* An animated web app that helps people understand basic Indian laws and rights, with search, filters and detail modals.
+
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,js&perline=4" />
+
+[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iam-madhuk/nyaybuddy)
+
+</td>
+<td width="50%" valign="top">
+
+### 👁️ [Azure OCR + Spring Boot](https://github.com/iam-madhuk/azure-ocr-springboot)
+A Java Spring Boot project built around Azure OCR.
+
+<img src="https://skillicons.dev/icons?i=java,spring,azure&perline=3" />
+
+[![Repo](https://img.shields.io/badge/View%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iam-madhuk/azure-ocr-springboot)
+
+</td>
+</tr>
+</table>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 ## 🎥 BiharGeeks
 
