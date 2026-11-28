@@ -1,186 +1,209 @@
 <div align="center">
 
-# Hi, I'm Madhu Kumari 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Madhu%20Kumari&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=I%20make%2015%20million%20operations%20a%20day%20look%20boring.&descAlignY=60&descSize=18" width="100%"/>
 
-### Senior Java Backend Engineer | Spring Boot • Microservices • AWS • Distributed Systems
+<a href="https://github.com/iam-madhuk">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=700&lines=Senior+Java+Backend+Engineer+%E2%98%95;Spring+Boot+%7C+Microservices+%7C+AWS;Concurrency+nerd+%F0%9F%94%92+Redis+locks+are+my+love+language;YouTuber+at+BiharGeeks+%F0%9F%8E%A5;9%2B+years+of+turning+coffee+into+scalable+APIs" alt="Typing SVG" />
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/i-am-madhuk/)
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/i-am-madhuk/)
 [![YouTube](https://img.shields.io/badge/YouTube-BiharGeeks-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@BiharGeeks)
-[![Topmate](https://img.shields.io/badge/Topmate-Book%20a%20Session-FF6C37?style=for-the-badge)](https://topmate.io/madhuk)
-[![Email](https://img.shields.io/badge/Email-madhuk0092%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madhuk0092@gmail.com)
+[![Topmate](https://img.shields.io/badge/Topmate-Book%20a%201:1-FF6C37?style=for-the-badge)](https://topmate.io/madhuk)
+[![Email](https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madhuk0092@gmail.com)
 
-![Profile Views](https://komarev.com/ghpvc/?username=iam-madhuk&label=Profile%20views&color=0e75b6&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=iam-madhuk&label=Visitors&color=00d4ff&style=for-the-badge)
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## 👩‍💻 `whoami`
 
-I'm an **Associate Staff Engineer at [Nagarro](https://www.nagarro.com/)** with **9+ years of experience** building **Java and Spring Boot microservices, REST APIs and distributed systems** for financial services and enterprise clients.
+```java
+public class Madhu implements BackendEngineer {
 
-- ⚙️ I currently work on a high-volume data processing system handling **15M+ operations per day**, using parallel streams, batch processing and asynchronous message queues
-- 🔒 I use **Redis-based distributed locking** to coordinate concurrent work across application instances
-- 🚀 I enjoy optimizing SQL queries and REST APIs for performance and reliability
-- ☁️ I build and deploy cloud applications on **AWS and Azure**
-- 🎥 I share coding tutorials, tech tips and backend solutions on **[YouTube: BiharGeeks](https://www.youtube.com/@BiharGeeks)**
-- 🧩 I like solving coding challenges, and I mentor fellow developers through [Topmate](https://topmate.io/madhuk)
+    String name        = "Madhu Kumari";
+    String role        = "Associate Staff Engineer @ Nagarro";
+    String experience  = "9+ years";
+    String basedIn     = "New Delhi, India 🇮🇳";
 
----
+    String[] superpowers = {
+        "Spring Boot microservices",
+        "High-volume data processing (15M+ ops/day)",
+        "Redis distributed locking",
+        "Query & API performance tuning",
+        "AWS + Azure cloud apps"
+    };
 
-## 🛠️ Tech Stack
+    String sideQuest   = "Teaching Java & backend on YouTube (BiharGeeks)";
+    String fuel        = "Chai, code reviews and a good concurrency bug";
 
-### Languages
-![Java](https://img.shields.io/badge/Java%208%20%7C%2011%20%7C%2017%20%7C%2021-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-
-### Backend & Frameworks
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-FF6F00?style=for-the-badge)
-
-### Databases & Caching
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
-
-### Testing, Tools & Collaboration
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+    public void work() {
+        while (alive) {
+            design();
+            build();
+            test();       // JUnit + Mockito, always
+            optimize();   // indexes, batching, pooling
+            ship();
+            repeat();
+        }
+    }
+}
+```
 
 ---
 
-## 🎯 What I Do Best
+## ⚡ The 15 Million Club
 
-| Area | What it looks like in practice |
-|---|---|
-| **High-volume processing** | Parallel streams, batch jobs and async message queues handling 15M+ operations/day |
-| **Concurrency** | Multithreading and Redis-based distributed locks to prevent conflicting processing across instances |
-| **Performance tuning** | Indexing, query optimization, pagination, batching and connection pooling for SQL and REST APIs |
-| **Cloud engineering** | AWS Lambda, S3, SNS, KMS and CloudWatch, plus Azure, with Jenkins CI/CD pipelines |
-| **Security** | Spring Security with JWT and OAuth; encryption with AWS KMS |
-| **Quality** | Unit and integration testing with JUnit and Mockito; code reviews and SonarQube checks |
-| **System design** | Database and service boundary design for scalable Spring Boot systems |
+> **15M+ operations per day.** That's the scale of the data processing system I help design and build.
 
----
+<div align="center">
 
-## 💼 Career Journey
+| 🧵 Parallel Streams | 📦 Batch Processing | 📨 Async Message Queues | 🔐 Redis Distributed Locks |
+|:---:|:---:|:---:|:---:|
+| Faster workload execution | Large datasets across MySQL and MongoDB | Decoupled, scalable processing | No conflicting work across instances |
 
-| Period | Company | Role |
-|---|---|---|
-| Nov 2022 – Present | **Nagarro** | Associate Staff Engineer |
-| May 2022 – Nov 2022 | **HCL Technologies** | Technical Lead |
-| May 2021 – Apr 2022 | **IBM India** | Senior System Engineer |
-| Dec 2019 – May 2021 | **Innovationm** | Senior Java Developer |
-| Mar 2017 – Nov 2019 | **Aithent Technologies** | Software Engineer |
-
-<details>
-<summary><b>Highlights from each role</b></summary>
-
-- **Nagarro:** Contributed to technical design for a Java and Spring Boot data processing system (15M+ ops/day). Built batch and scheduled workflows across MySQL and MongoDB, file upload services with AWS S3, and automated test suites.
-- **HCL Technologies:** Led Azure and AWS cloud application development in an Agile team. Built real-time alerting with Lambda and SNS, integrated KMS encryption, and set up Jenkins pipelines with CloudWatch monitoring.
-- **IBM India:** Developed Java backend services and RESTful APIs for a financial services client.
-- **Innovationm:** Built Spring Boot microservices for credit card and mutual fund platforms and resolved production issues using AWS logs.
-- **Aithent Technologies:** Modernized legacy Java frameworks, upgraded data mappings and managed builds and releases.
-
-</details>
-
----
-
-## 🏗️ Architecture I Work With
+</div>
 
 ```
-Client ──▶ REST API (Spring Boot) ──▶ Service Layer ──▶ MySQL / MongoDB
-                  │                         │
-                  │                         ├──▶ Redis (caching + distributed locks)
-                  │                         ├──▶ Message Queue (async processing)
-                  │                         └──▶ AWS S3 (file storage)
-                  │
-                  └──▶ Spring Security (JWT / OAuth)
+        ┌─────────────┐     ┌───────────────┐     ┌──────────────────┐
+Client ─▶  REST API   ├────▶│ Service Layer ├────▶│ MySQL / MongoDB  │
+        │ Spring Boot │     └──────┬────────┘     └──────────────────┘
+        └──────┬──────┘            │
+               │                   ├──▶ 🔴 Redis   (cache + distributed locks)
+        Spring Security            ├──▶ 📨 Queue   (async processing)
+        (JWT / OAuth)              └──▶ ☁️ AWS S3  (file storage)
 
-Batch / Scheduled Jobs ──▶ Parallel Streams ──▶ Persist at scale
-CI/CD: Git ──▶ Jenkins ──▶ SonarQube ──▶ Docker ──▶ Kubernetes / Cloud
+   ⏰ Scheduled jobs ─▶ Parallel Streams ─▶ Batch persist ─▶ 📈 at scale
 ```
+
+---
+
+## 🧰 My Arsenal
+
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java%208%20%7C%2011%20%7C%2017%20%7C%2021-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-FF6F00?style=flat-square)
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat-square)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![IntelliJ](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+
+</div>
+
+**AI-assisted dev?** Yes. I pair with GitHub Copilot, ChatGPT, Claude and Cursor, and I still review every line. 🤝
+
+---
+
+## 🗺️ Quest Log (Career Timeline)
+
+```
+2017 ─┬─ 🟢 Aithent Technologies ── Software Engineer
+      │      Modernized legacy Java frameworks, managed builds & releases
+2019 ─┼─ 🔵 Innovationm ────────── Senior Java Developer
+      │      Spring Boot microservices for credit card & mutual fund platforms
+2021 ─┼─ 🟣 IBM India ──────────── Senior System Engineer
+      │      Java backend + REST APIs for a financial services client
+2022 ─┼─ 🟠 HCL Technologies ───── Technical Lead
+      │      Led Azure & AWS apps, Lambda + SNS alerting, KMS, Jenkins CI/CD
+2022 ─┴─ 🔴 Nagarro ───────────── Associate Staff Engineer  ◀── you are here
+             15M+ ops/day system: parallel streams, batching, queues, Redis locks
+```
+
+---
+
+## 🏅 Achievements Unlocked
+
+- 🏆 Contributed to a system processing **15M+ operations per day**
+- ☁️ Built **real-time alerting** with AWS Lambda and SNS
+- 🔐 Integrated **AWS KMS** encryption into cloud applications
+- ⚡ Tuned SQL and REST APIs with indexing, pagination, batching and connection pooling
+- 📦 Built scalable **file upload and AWS S3** storage services
+- 🧑‍✈️ Led an Agile team as **Technical Lead**
+- 🎓 **MCA** (GGSIPU) and **BCA** (IGNOU)
+- 📜 HackerRank *Problem Solving (Basic)* · LinkedIn *Problem Solving Techniques* · Udemy *Ultimate AWS Certified Cloud Practitioner*
+
+---
+
+## 🎥 Beyond the Code: BiharGeeks
+
+I run **[BiharGeeks](https://www.youtube.com/@BiharGeeks)**, a place where complex backend topics get explained in plain language:
+
+- ☕ Java & Spring Boot, made approachable
+- 🧠 Backend and system design concepts
+- 🎯 Interview prep and career tips
+
+Stuck on a career decision or want a mock interview? **[Grab a slot on Topmate →](https://topmate.io/madhuk)**
+
+---
+
+## 📊 Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=iam-madhuk&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iam-madhuk&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=iam-madhuk&theme=tokyonight&hide_border=true&background=0d1117)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=iam-madhuk&theme=tokyo-night&hide_border=true&bg_color=0d1117)
+
+</div>
 
 ---
 
 ## 🌱 Currently
 
-- 🔭 Going deeper on **system design** and **distributed systems**
-- 🤖 Using **AI-assisted development** (GitHub Copilot, ChatGPT, Claude, Cursor) to ship faster
-- 📹 Creating backend and Java content for **BiharGeeks**
+| | |
+|---|---|
+| 🔭 **Exploring** | System design and distributed systems |
+| 🔨 **Building** | Scalable Spring Boot services at Nagarro |
+| 🎬 **Creating** | New Java and backend videos for BiharGeeks |
+| 💬 **Ask me about** | Java, Spring Boot, concurrency, AWS, interviews |
 
 ---
 
-## 📊 GitHub Stats
+## 🎲 Fun Facts
+
+- 🧵 I find a well-placed Redis lock more satisfying than it should be
+- 🐛 My favorite bugs are the ones that only show up under load
+- ☕ I run on chai and Java (both strong)
+- 📚 I believe if you can't explain it simply, you haven't learned it yet, which is why I make videos
+
+---
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=iam-madhuk&show_icons=true&theme=radical&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iam-madhuk&layout=compact&theme=radical&hide_border=true)
+### 🤝 Let's build something great together
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=iam-madhuk&theme=radical&hide_border=true)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/i-am-madhuk/)
+[![YouTube](https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@BiharGeeks)
+[![Topmate](https://img.shields.io/badge/-Topmate-FF6C37?style=for-the-badge)](https://topmate.io/madhuk)
+[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:madhuk0092@gmail.com)
 
-</div>
+*⭐ Found something useful? Drop a star, it keeps the chai flowing. ⭐*
 
----
-
-## 🎓 Education & Certifications
-
-- 🎓 **MCA**, Guru Gobind Singh Indraprastha University (2014 – 2017)
-- 🎓 **BCA**, IGNOU (2011 – 2014)
-- 🏅 **Problem Solving (Basic)**, HackerRank (Mar 2026)
-- 🏅 **Problem Solving Techniques**, LinkedIn (Aug 2020)
-- 🏅 **Ultimate AWS Certified Cloud Practitioner**, Udemy (2022)
-
----
-
-## 📺 Content & Community
-
-I run **[BiharGeeks](https://www.youtube.com/@BiharGeeks)** on YouTube, where I share:
-
-- Java and Spring Boot tutorials
-- Backend and system design concepts
-- Interview preparation tips and career guidance
-
-Want career guidance or a mock interview? **[Book a session on Topmate](https://topmate.io/madhuk)**.
-
----
-
-## 🤝 Let's Connect
-
-I'm happy to talk about backend engineering, Java, cloud, interviews or collaboration.
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/i-am-madhuk/)
-- 📺 [YouTube: BiharGeeks](https://www.youtube.com/@BiharGeeks)
-- 📅 [Topmate](https://topmate.io/madhuk)
-- 📧 madhuk0092@gmail.com
-
----
-
-## 💡 Fun Fact
-
-I turn complex backend topics into simple tutorials, and I'm always up for a good concurrency bug hunt. 🐛
-
-<div align="center">
-
-⭐ *If you find something useful here, drop a star!* ⭐
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%"/>
 
 </div>
